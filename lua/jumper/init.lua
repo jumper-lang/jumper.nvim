@@ -21,8 +21,8 @@ local M = {}
 --- The language server this version of the plugin runs: a release of jumper-lang/jumper. `sha256` is the content
 --- of that release's jmp.jar.sha256; nil (a version not pinned yet) - the release's own jmp.jar.sha256 is trusted.
 M.server = {
-  version = "0.11.0",
-  sha256 = "fec89991055699f69c39112e4024e7f088dd023c8f8b8560511090b1d9a31c4d",
+  version = "0.12.2",
+  sha256 = "452619f8e4e2ac20f928c785b0eae3a4fc74a9204b52baf35e2852fa3c41a8db",
 }
 
 local RELEASES = "https://github.com/jumper-lang/jumper/releases/download/"
